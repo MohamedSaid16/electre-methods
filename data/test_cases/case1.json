@@ -1,0 +1,14 @@
+{
+  "name": "Simple 3x3 Test Case",
+  "description": "Simple test case with 3 alternatives and 3 criteria",
+  "alternatives": [
+    {"name": "A1", "values": [10, 8, 9]},
+    {"name": "A2", "values": [12, 9, 7]},
+    {"name": "A3", "values": [11, 7, 8]}
+  ],
+  "criteria": [
+    {"name": "Criterion1", "weight": 0.4, "direction": "min"},
+    {"name": "Criterion2", "weight": 0.35, "direction": "max"},
+    {"name": "Criterion3", "weight": 0.25, "direction": "max"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Environmental Projects Case",
+  "description": "Environmental impact assessment of projects (from PDF example)",
+  "alternatives": [
+    {"name": "P1", "values": [10, 20, 5, 10, 16]},
+    {"name": "P2", "values": [0, 5, 5, 16, 10]},
+    {"name": "P3", "values": [0, 10, 0, 16, 7]},
+    {"name": "P4", "values": [20, 5, 10, 10, 13]},
+    {"name": "P5", "values": [20, 10, 15, 10, 13]},
+    {"name": "P6", "values": [20, 10, 20, 13, 13]}
+  ],
+  "criteria": [
+    {"name": "Noise", "weight": 0.3, "direction": "min"},
+    {"name": "Land Separation", "weight": 0.2, "direction": "min"},
+    {"name": "Air Pollution", "weight": 0.3, "direction": "min"},
+    {"name": "Territory Impact", "weight": 0.1, "direction": "min"},
+    {"name": "Recreational Impact", "weight": 0.1, "direction": "min"}
+  ]
+}
